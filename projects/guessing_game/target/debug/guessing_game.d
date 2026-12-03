@@ -1,0 +1,1 @@
+C:\Users\victor.farias\Documents\vih_proj\learning-rust\projects\guessing_game\target\debug\guessing_game.exe: C:\Users\victor.farias\Documents\vih_proj\learning-rust\projects\guessing_game\src\main.rs
